@@ -114,7 +114,17 @@ The database starts empty.
 - Alerts page with short-lived snapshots for outsiders
 - Engagement estimation from short video clips
 - Deployment with Docker
-
+## For backend
+..\backend\venv\Scripts\activate
+python -m uvicorn main:app --reload --port 8000
 ## Screenshots
-
-_Add screenshots of the dashboard, the AI review screen and the attendance report here._
+![Login page](image-1.png)
+![Admin Dashboard](image-2.png)
+![Admin Classes](image-3.png)
+![Admin Teachers](image-4.png)
+![Admin Attendance](image-5.png)
+![Admin Analytics](image-6.png)
+![Teacher dashboard](image-7.png)
+![Teacher Classview](image-8.png)
+![Teacher Ai Attendance](image-9.png)
+![After Attendance verification](image-10.png)
