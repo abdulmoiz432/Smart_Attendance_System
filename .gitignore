@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.local
+
+# dependencies and build output
+node_modules/
+.next/
+venv/
+__pycache__/
+*.pyc
+
+# old versions and local files
+_archive/
+*.zip
+.DS_Store
+
+backend/
